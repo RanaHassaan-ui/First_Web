@@ -19,7 +19,7 @@
 
 A = int(input('Please Enter Your Number : '))
 for x in range(A,A*10+A,A):
-    print(x)
+    print("Congratulations!!!",x)
 
 # PASS STATEMENT
 for z in range(1,11):
